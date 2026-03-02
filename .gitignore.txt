@@ -1,0 +1,25 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# IDE 配置（如 PyCharm）
+.idea/
+.vscode/
+
+# 数据文件（可根据需要保留或排除）
+data/raw/*.xlsx
+data/raw/*.parquet
+data/cleaned/
+
+# 模型和编码器（备份模型可能很大，可选排除）
+artifacts/model/*.pkl
+artifacts/encoders/*.pkl
+
+# 日志和临时文件
+*.log
+.DS_Store

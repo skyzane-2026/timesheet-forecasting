@@ -1,0 +1,3 @@
+# config/paths.yaml
+raw_data_dir: "data/raw"
+artifacts_dir: "artifacts"

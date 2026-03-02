@@ -1,0 +1,38 @@
+# config/features.yaml
+phase_weights:
+  售前: 0.05
+  立项阶段: 0.00
+  原理样机: 0.4
+  P2-A样: 0.3
+  P3-B样: 0.1
+  P4-C样: 0.05
+  C2样: 0.05
+  C1样: 0.05
+  P5-SOP: 0.00
+  EOP: 0.0
+  EOL: 0.0
+
+project_type_levels:
+  M0 改型: 1
+  M1 应用开发: 2
+  M2 新平台开发: 3
+  M3 技术预研: 4
+  S-非标样机: 5
+
+feature_groups:
+  categorical:
+    - 三级部门
+    - 四级部门
+    - 客户简称
+    - 产品平台
+    - 项目阶段
+    - 研发活动
+    - 岗位名称
+
+  numerical:
+    - progress_ratio
+    - days_to_sop
+    - phase_weight
+    - decay_factor
+    - project_duration_days
+    - project_type_level
